@@ -5,4 +5,6 @@ The aim of the wiki is to give a quick overview about the language and its synta
 * Java
 * C++
 
-I had learnt C++, Java, Ruby. Later I had to learnt Go and Python for prototyping for a different project. Started getting confusion over the syntax and features while switching languages. This was a solution born to solve it and probably it could be of use to someone else as well. Thinking more over it, thought would elaborate a bit on the tools that can be used with each of these languages and their best use cases.
+I had learnt C++, Java, Ruby. Later I had to learnt Go and Python for prototyping for a different project. Started getting confusion over the syntax and features while switching languages. This was a solution born to solve it and probably it could be of use to someone else as well.
+
+Thinking more over it, thought would elaborate a bit on the tools that can be used with each of these languages and their best use cases.
