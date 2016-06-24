@@ -1,5 +1,5 @@
 The aim of the wiki is to give a quick overview about the language and its syntax. It covers 
-* Python
+* [Python] (https://github.com/chenthillrulz/polyglot/wiki/Python)
 * Ruby
 * Go
 * Java
