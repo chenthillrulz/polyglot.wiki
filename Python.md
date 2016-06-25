@@ -5,7 +5,7 @@ Uses indentation to denote the body of a loop, function, conditional statements 
     settings for vim,
     set tabstop=8 softtabstop=0 expandtab shiftwidth=4 smarttab
 
-###  Basic data types
+##  Basic data types
 integer, string, float, complex
 Boolean - True, False
 del - to remove the reference of a variable
@@ -68,3 +68,44 @@ local and global variables same as C.
 global variable_name - to access global variable
 
 pass - statement is a no op. useful for empty api documentation
+
+## BuiltIn Data Structures
+### List
+    list =  [ 'abcd', 786 , 2.23, 'john', 70.2 ]
+
+    list[start:stop:step] to slice a list
+
+    list [::-1] - reverses the list
+### Tuple
+It is a immutable list
+
+    tuple = ( 'abcd', 786 , 2.23, 'john', 70.2  )
+### Dictionary
+    dict = { jack': 4098, 'jones': 4139}
+    dict['first'] = "Add the first item"
+    dict[2]     = "This is two"
+### Set
+    set = { 'apple', "orange" }
+    
+## Modules
+A module is a file containing python code. modules provide namespacing.
+
+    import module1[, module2[,... moduleN] - to import whole module
+    from module_name import func_name
+    from module_name import * - lets you access function_names, variables without specifying module_name
+
+Modules are searched first in current directory, then PYTHONPATH and default installation dependent path - /usr/local/lib/python/
+
+## Package
+Package is a collection of modules specified in __init__.py . Directory name being the package name.
+
+    __all__ = [module1, module2] (in __init__.py)- for supporting from package_name import *
+
+    dir(package_name) - outputs all the names defined in a module
+    globals() - returns global names
+    locals() - from a function returns local names
+    reload(module_name) - to execute the top level code of module again.
+
+    if __name__ == "__main__":
+        functions to run when the module is run as a script
+## Python Command Line Arguments
