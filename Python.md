@@ -1,5 +1,10 @@
 Python is dynamically typed interpreted object oriented language. Python uses indentation to identify the body of functions, loop and conditions. It is garbage collected.
 
+Uses indentation to denote the body of a loop, function, conditional statements etc. Usually tab space can be set to 4 spaces.
+
+    settings for vim,
+    set tabstop=8 softtabstop=0 expandtab shiftwidth=4 smarttab
+
 ###  Basic data types
 integer, string, float, complex
 Boolean - True, False
@@ -13,3 +18,53 @@ del - to remove the reference of a variable
     literals across multiple lines \
     """
 Python strings are immutable
+## Arithmetic operators
+    ** - exponent
+    // - Floor
+    Rest of the operators are same as C.
+## Descriptive operators
+    in, not in - membership operators
+    is, is not - identity operators
+    or, and, not - logical operators
+## Conditional operators
+    if (expression):
+        statements
+    elif expression:
+        statement(s)
+    else: statement
+## Loops
+    for iterating_var in sequence:
+        statement(s)
+
+    for i in range(10)
+    for i in range(5,10)
+    range generates arithmetic progressions
+
+    while expression:
+        statement(s)
+    has else statement which can be tagged along with end of loop. executed unless loop is terminated by break
+    break and continue statements similar to C
+## Functions
+    def function_name (parameters):
+        """function documentation"""
+        statements
+        return [expression]
+
+All parameters are passed by reference
+argument types: required, keyword, default, variable length
+
+Variable length args,
+
+    def function_name ([formal_args], *var_args_tuple)
+
+Anonymous functions,
+
+    lambda [arg1 [,arg2,.....argn]]:expression
+
+return statement with no arguments is same as return None
+
+local and global variables same as C.
+
+global variable_name - to access global variable
+
+pass - statement is a no op. useful for empty api documentation
