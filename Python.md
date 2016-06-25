@@ -42,6 +42,7 @@ Python strings are immutable
 
     while expression:
         statement(s)
+
     has else statement which can be tagged along with end of loop. executed unless loop is terminated by break
     break and continue statements similar to C
 ## Functions
