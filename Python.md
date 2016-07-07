@@ -76,13 +76,19 @@ pass - statement is a no op. useful for empty api documentation
 
     list[start:stop:step] to slice a list
 
-    list [::-1] - reverses the list    
+    list [::-1] - reverses the list
 
  Looping
-   
-    zip - pair multiple sequences and loop through,
+    for i in list:
+        print i
+ 
     for q, a in zip(questions, answers):
-        print (q, a)    
+        print (q, a)
+    zip - pair multiple sequences and loop through,
+
+    for i, v in enumerate(['tic', 'tac', 'toe']):
+        print(i, v)
+    fetch index and value of a sequence using enumerate
 
 ### Tuple
 It is a immutable list
