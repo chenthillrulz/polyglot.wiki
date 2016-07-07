@@ -104,6 +104,9 @@ It is a immutable list
 
 ### Set
     set = { 'apple', "orange" }
+
+    'apple' in set
+    - find if apple is a member of set.
     
 ## Modules
 A module is a file containing python code. modules provide namespacing.
