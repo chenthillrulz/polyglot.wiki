@@ -3,7 +3,6 @@ Quick overview about the language and its syntax. It covers
 * Ruby
 * Go
 * Java
-* C++
 
 I had learnt C++, Java, Ruby, Go. Later I had to learn Python for prototyping for a different project. Started getting confusion over the syntax and features while switching languages. This was a solution born to solve it and probably it could be of use to someone else as well.
 
