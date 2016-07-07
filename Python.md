@@ -76,7 +76,14 @@ pass - statement is a no op. useful for empty api documentation
 
     list[start:stop:step] to slice a list
 
-    list [::-1] - reverses the list
+    list [::-1] - reverses the list    
+
+ Looping
+   
+    zip - pair multiple sequences and loop through,
+    for q, a in zip(questions, answers):
+        print (q, a)    
+
 ### Tuple
 It is a immutable list
 
@@ -85,6 +92,10 @@ It is a immutable list
     dict = { jack': 4098, 'jones': 4139}
     dict['first'] = "Add the first item"
     dict[2]     = "This is two"
+
+    for k, v in dict.items():
+        print(k, v)
+
 ### Set
     set = { 'apple', "orange" }
     
