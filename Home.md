@@ -1,4 +1,5 @@
 + Choosing between IAAS, PAAS, BAAS, own deployment
+
 Quick overview about the language and its syntax. It covers 
 * [Python] (https://github.com/chenthillrulz/polyglot/wiki/Python)
 * Ruby
