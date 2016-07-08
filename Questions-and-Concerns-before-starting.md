@@ -3,7 +3,7 @@
   - Is it a phase of addressing the performance and scalability bottle necks ?
   - Is it for an already existing enterprise product ?
 
-+ What kind of application is it
++ What kind of application is it ?
   - Is it a web app backed with website/REST interfaces for mobile ?
   - Is it backend as a service ?
   - Is it a REST connector for a  already existing backend developed in language such as C/C++ ?
