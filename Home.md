@@ -10,4 +10,6 @@
 
 [Chooosing a web UI library] (https://github.com/chenthillrulz/polyglot/wiki/Chooosing-a-web-UI-library)
 
+[Hybrid vs Native mobile Apps](https://github.com/chenthillrulz/polyglot/wiki/Hybrid-vs-Native-mobile-Apps)
+
 [IAAS, PAAS, BAAS, own deployment] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-between-IAAS,-PAAS,-BAAS,-own-deployment)
