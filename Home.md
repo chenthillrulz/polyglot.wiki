@@ -2,14 +2,7 @@
 
 [Question and Concerns] (https://github.com/chenthillrulz/polyglot/wiki/Questions-and-Concerns-before-starting) to ask oneself before starting a web or mobile app.
 
+[Choosing of a Database] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-a-database)
+[Choosing of a programming language] (https://github.com/chenthillrulz/polyglot/wiki/Choice-of-programming-language)
+[Choosing of a webframe-work] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-a-web-framework-or-application-server)
 + [IAAS, PAAS, BAAS, own deployment] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-between-IAAS,-PAAS,-BAAS,-own-deployment)
-
-Quick overview about the language and its syntax. It covers 
-* [Python] (https://github.com/chenthillrulz/polyglot/wiki/Python)
-* Ruby
-* Go
-* Java
-
-I had learnt C++, Java, Ruby, Go. Later I had to learn Python for prototyping for a different project. Started getting confusion over the syntax and features while switching languages. This was a solution born to solve it and probably it could be of use to someone else as well.
-
-Thinking more over it, thought would elaborate a bit on the tools that can be used with each of these languages and their best use cases.
