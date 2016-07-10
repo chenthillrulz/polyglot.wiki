@@ -19,6 +19,7 @@
 + Maintainability
 + Developer's in market - can be also related to budget as well
 + Performance and Scalability
++ Security
 + Debugging and Profiling tools
 + Ease of deployment
 + Ease of providing updates
