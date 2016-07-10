@@ -1,6 +1,7 @@
 Ruby on Rails is an extremely productive web application framework written in Ruby by David Heinemeier Hansson.
 
-    Rapid Development, Convention over configuration, Best suited for novice web programmers, MetaProgramming
+    Rapid Development, Convention over configuration, MetaProgramming,
+    Easy for Beginners
 
 
 ###Directory Structure
