@@ -3,6 +3,9 @@
 [Question and Concerns] (https://github.com/chenthillrulz/polyglot/wiki/Questions-and-Concerns-before-starting) to ask oneself before starting a web or mobile app.
 
 [Choosing of a Database] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-a-database)
+
 [Choosing of a programming language] (https://github.com/chenthillrulz/polyglot/wiki/Choice-of-programming-language)
+
 [Choosing of a webframe-work] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-a-web-framework-or-application-server)
-+ [IAAS, PAAS, BAAS, own deployment] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-between-IAAS,-PAAS,-BAAS,-own-deployment)
+
+[IAAS, PAAS, BAAS, own deployment] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-between-IAAS,-PAAS,-BAAS,-own-deployment)
