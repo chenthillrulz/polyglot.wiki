@@ -6,7 +6,7 @@
 
 AWS Elastic Beanstalk, Windows Azure, Heroku, Force.com, Google App Engine, Apache Stratos.
 
-##BAAS
+##MBAAS
 
 Kinvey, Parse, Kumulos, etc.
 
