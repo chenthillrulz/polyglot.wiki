@@ -18,3 +18,6 @@ Similar to flask, but built using Ruby.
 Play-java
 
 It is highly scalable web framework. Has a web-server 'netty' bundled within.
+
+##References
+[WebFrameWorks Benchmark] (https://www.techempower.com/benchmarks/)
