@@ -1,8 +1,9 @@
 ##Angular JS
 
-##Ember Js
+##Ember JS
 
 ##Backbone JS
 
+## React JS
 
 ##Simple page
