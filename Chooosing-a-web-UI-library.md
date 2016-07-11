@@ -1,9 +1,9 @@
-##Angular JS
+Angular JS
 
-##Ember JS
+Ember JS
 
-##Backbone JS
+Backbone JS
 
-## React JS
+React JS
 
-##Simple page
+Simple page
