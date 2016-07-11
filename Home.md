@@ -12,4 +12,4 @@
 
 [Hybrid vs Native mobile Apps](https://github.com/chenthillrulz/polyglot/wiki/Hybrid-vs-Native-mobile-Apps)
 
-[IAAS, PAAS, BAAS, own deployment] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-between-IAAS,-PAAS,-BAAS,-own-deployment)
+[IAAS, PAAS, BAAS, Own Deployment] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-between-IAAS,-PAAS,-BAAS,-own-deployment)
