@@ -4,11 +4,11 @@
 
 [Choosing a Database] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-a-database)
 
-[Choosing a programming language] (https://github.com/chenthillrulz/polyglot/wiki/Choice-of-programming-language)
+[Choosing a Programming language] (https://github.com/chenthillrulz/polyglot/wiki/Choice-of-programming-language)
 
-[Choosing a webframe-work] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-a-web-framework-or-application-server)
+[Choosing a Webframe-work] (https://github.com/chenthillrulz/polyglot/wiki/Choosing-a-web-framework-or-application-server)
 
-[Choosing a web UI library] (https://github.com/chenthillrulz/polyglot/wiki/Chooosing-a-web-UI-library)
+[Choosing a Web UI library] (https://github.com/chenthillrulz/polyglot/wiki/Chooosing-a-web-UI-library)
 
 [Hybrid vs Native mobile Apps](https://github.com/chenthillrulz/polyglot/wiki/Hybrid-vs-Native-mobile-Apps)
 
